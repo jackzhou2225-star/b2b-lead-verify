@@ -1,0 +1,9 @@
+company,city,domain,evidence,sources,phone,role,uscc
+华东工业设备 A 公司,宁波,化工装备,A,4,verified,decision,91330100MA1AB12XYY
+长三角装备 B 公司,宁波,化工装备,A,3,verified,purchase,91330100MA1CD34XYD
+江南食品机械 C 公司,嘉兴,食品包装机械,B,2,verified,tech,91330200MA1EF56XY1
+环能环保工程 D 公司,嘉兴,环保工程,A,2,single,decision,91330200MA1GH78XYF
+北方新能源材料 E 公司,湖州,新能源电池材料,B,1,conflict,other,91330300MA1LJ90XYP
+江海电力设备 F 公司,湖州,电力设备,A,3,verified,decision,91330300MA1KL23XY3
+苏南精密 G 公司,宁波,半导体设备,C,1,none,other,91330100MA1MN45XY7
+沿海化工装备 H 公司,嘉兴,化工装备,A,4,verified,tech,91330200MA1PQ67XYT
